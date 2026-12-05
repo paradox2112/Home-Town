@@ -1,0 +1,17 @@
+ADD YOUR PHOTOGRAPHS HERE
+
+Use these filenames so the website can find each image:
+- hero.jpg
+- lake-chamo.jpg
+- lake-abaya.jpg
+- dorze.jpg
+- hotel.jpg
+- arba-minch-city.jpg
+- local-market.jpg
+- local-food.jpg
+- nech-sar.jpg
+- forty-springs.jpg
+- landscape.jpg
+
+Use photographs you have permission to use. For a consistent look, choose
+wide landscape photos for the hero and attraction cards.

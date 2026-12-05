@@ -1,0 +1,124 @@
+IMAGE CREDITS AND LICENSES
+
+Please keep this file with the project. The photographs below are from Wikimedia
+Commons. Each file page records the original author and license. When using an
+image, include the credit in the website or in your project references.
+
+1. HERO IMAGE — save as: hero.jpg
+   Image: Nechisar National Park, Lake Abaya and Lake Chamo seen from Arba Minch
+   Author: Bernard Gagnon
+   License: Creative Commons Attribution-ShareAlike 3.0 (CC BY-SA 3.0)
+   File page:
+   https://commons.wikimedia.org/wiki/File:Nechisar_National_Park_01.jpg
+
+2. LAKE CHAMO — save as: lake-chamo.jpg
+   Image: View towards Lake Chamo from the Paradise Lodge at Arba Minch (36)
+   Author: Richard Mortel
+   License: Creative Commons Attribution 2.0 (CC BY 2.0)
+   File page:
+   https://commons.wikimedia.org/wiki/File:View_towards_Lake_Chamo_from_the_Paradise_Lodge_at_Arba_Minch_(36)_(29115255006).jpg
+
+3. LAKE ABAYA — save as: lake-abaya.jpg
+   Image: Lake Abaya, Ethiopia as seen from Dorze Village
+   Author: Bamse
+   License: Creative Commons Attribution-ShareAlike 3.0 (CC BY-SA 3.0)
+   File page:
+   https://commons.wikimedia.org/wiki/File:Lake_Abaya.jpg
+
+4. DORZE VILLAGE — save as: dorze.jpg
+   Image: Typical Dorze huts
+   Author: Jens Klinzing
+   License: Creative Commons Attribution 3.0 (CC BY 3.0)
+   File page:
+   https://commons.wikimedia.org/wiki/File:Typical_dorze_huts.JPG
+
+5. HOTEL / LODGE — save as: hotel.jpg
+   Image: Paradise Lodge, Arba Minch (1)
+   Author: Richard Mortel
+   License: Creative Commons Attribution 2.0 (CC BY 2.0)
+   File page:
+   https://commons.wikimedia.org/wiki/File:Paradise_Lodge,_Arba_Minch_(1)_(29116326386).jpg
+
+6. NECH SAR — save as: nech-sar.jpg
+   You can reuse the panoramic hero photograph for this card, or select another
+   photograph from Wikimedia Commons and record its author and license here.
+   Image: Nechisar National Park 01
+   Author: Bernard Gagnon
+   License: Creative Commons Attribution-ShareAlike 3.0 (CC BY-SA 3.0)
+   File page:
+   https://commons.wikimedia.org/wiki/File:Nechisar_National_Park_01.jpg
+
+HOW TO DOWNLOAD:
+1. Open a file page above.
+2. Click the image or the "Original file" link.
+3. Save the image into this project's images folder.
+4. Rename it to the filename shown above.
+5. Do not remove the author/license credits.
+
+ATTRIBUTION:
+CC BY requires credit to the author, a link to the license, and a note if changes
+were made. CC BY-SA also requires adaptations to be shared under the same or a
+compatible license. Check the individual file page before publishing or sharing.
+
+ADDITIONAL IMAGE SUGGESTIONS
+
+7. WUBETE HOTEL — save as: wubete-hotel.jpg
+   Candidate: Tripadvisor Wubete Hotel photo gallery (lobby photo shown in search)
+   Source page:
+   https://www.tripadvisor.com/Hotel_Review-g776853-d26527796-Reviews-Wubete_Hotel-Arba_Minch_Southern_Nations_Nationalities_and_People_s_Region.html
+   IMPORTANT: A reuse license was not confirmed. Ask permission or use an image
+   supplied by the hotel before publishing.
+
+8. LOCAL FOOD — save as: local-food.jpg
+   Image: Kocho (flat bread) made from the false banana with sauces
+   Author: Richard Mortel
+   License: Creative Commons Attribution 2.0 (CC BY 2.0)
+   File page:
+   https://commons.wikimedia.org/wiki/File:Kocho_(flat_bread)_made_from_the_false_banana_with_sauces_(29029519772).jpg
+
+9. GAMO / DORZE CULTURE — save as: gamo-culture.jpg
+   Image: Dorze people (traditional clothing)
+   Author: Dagim Leykun
+   License: Creative Commons Attribution-ShareAlike 4.0 (CC BY-SA 4.0)
+   File page:
+   https://commons.wikimedia.org/wiki/File:Dorze_people.jpg
+
+10. FORTY SPRINGS — save as: forty-springs.jpg
+    Image: Natural pool in Arba Minch
+    Author: Claudijo Borovic
+    License: Creative Commons Attribution-ShareAlike 4.0 (CC BY-SA 4.0)
+    File page:
+    https://commons.wikimedia.org/wiki/File:Natural_pool_in_Arba_Minch.jpg
+
+11. BRIDGE OF GOD / LAKES AERIAL — save as: bridge-of-god.jpg
+    Image: Arba Minch, Chamo and Abaya (Sentinel-2 satellite image)
+    Author: Yonas Kidane
+    License: Creative Commons Attribution-ShareAlike 2.0 (CC BY-SA 2.0)
+    File page:
+    https://commons.wikimedia.org/wiki/File:Arba_Minch,_Chamo_and_Abaya.jpg
+    NOTE: This is a satellite image showing the city and both lakes, not a ground
+    photograph of the Bridge of God.
+
+12. ARBA MINCH SURROUNDING LANDSCAPE — save as: arba-minch-landscape.jpg
+    Image: Rural landscape on the outskirts of Arba Minch
+    File page:
+    https://commons.wikimedia.org/wiki/File:Rural_landscape_on_the_outskirts_of_Arba_Minch,_Ethiopia.jpg
+    Check the license details on the file page before reuse.
+
+13. CITY VIEW — save as: arba-minch-city.jpg
+    Suggested source: Wikimedia Commons Arba Minch category, which includes
+    city streets, hillside neighbourhoods and lake viewpoints:
+    https://commons.wikimedia.org/wiki/Category:Arba_Minch
+
+14. PARADISE LODGE — save as: paradise-lodge.jpg
+    Image: Paradise Lodge, Arba Minch (1)
+    Author: Richard Mortel
+    License: Creative Commons Attribution 2.0 (CC BY 2.0)
+    File page:
+    https://commons.wikimedia.org/wiki/File:Paradise_Lodge,_Arba_Minch_(1)_(29116326386).jpg
+
+15. HAILE RESORT — keep existing file as: hotel.jpg
+    For a separate licensed photograph, see:
+    https://commons.wikimedia.org/wiki/File:Lake_Abaya_in_Arba_Minch,_Ethiopia.jpg
+    This is a Lake Abaya sunset view from Haile Resort, not an exterior hotel photo.
+
