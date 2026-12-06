@@ -1,0 +1,77 @@
+IMAGE CREDITS — DISCOVER ARBA MINCH
+
+The following newly added photographs were sourced from Wikimedia Commons.
+Please retain these credits when publishing or sharing the website.
+
+1. natural-pool.jpg
+   Title: Natural pool in Arba Minch
+   Author: Claudijo Borovic
+   Licence: Creative Commons Attribution-ShareAlike 4.0 (CC BY-SA 4.0)
+   Source: https://commons.wikimedia.org/wiki/File:Natural_pool_in_Arba_Minch.jpg
+   Licence: https://creativecommons.org/licenses/by-sa/4.0/
+
+2. chamo-crocodile.jpg
+   Title: Crocodile, Lake Chamo (10)
+   Author: Richard Mortel
+   Licence: Creative Commons Attribution 2.0 (CC BY 2.0)
+   Source: https://commons.wikimedia.org/wiki/File:Crocodile,_Lake_Chamo_(10)_(28532365203).jpg
+   Licence: https://creativecommons.org/licenses/by/2.0/
+
+3. chamo-pelicans.jpg
+   Title: Pelicans, Lake Chamo (3)
+   Author: Richard Mortel
+   Licence: Creative Commons Attribution 2.0 (CC BY 2.0)
+   Source: https://commons.wikimedia.org/wiki/File:Pelicans,_Lake_Chamo_(3)_(29071356471).jpg
+   Licence: https://creativecommons.org/licenses/by/2.0/
+
+4. town-street.jpg
+   Title: Street in Arba Minch
+   Author: Bernard Gagnon
+   Licence: Please check the current Wikimedia Commons file page before redistribution.
+   Source: https://commons.wikimedia.org/wiki/File:Street_in_Arba_Minch.jpg
+
+5. rural-landscape.jpg
+   Title: Rural landscape on the outskirts of Arba Minch, Ethiopia
+   Author: JosepMGracia
+   Licence: Creative Commons Attribution-ShareAlike 4.0 (CC BY-SA 4.0)
+   Source: https://commons.wikimedia.org/wiki/File:Rural_landscape_on_the_outskirts_of_Arba_Minch,_Ethiopia.jpg
+   Licence: https://creativecommons.org/licenses/by-sa/4.0/
+
+6. chamo-viewpoint.jpg
+   Title: View towards Lake Chamo from the Paradise Lodge at Arba Minch
+   Author: Richard Mortel
+   Licence: Creative Commons Attribution 2.0 (CC BY 2.0)
+   Source: https://commons.wikimedia.org/wiki/File:View_towards_Lake_Chamo_from_the_Paradise_Lodge_at_Arba_Minch_(33)_(28861118490).jpg
+   Licence: https://creativecommons.org/licenses/by/2.0/
+
+7. dorze-weaving.jpg
+   Author: Jens Klinzing
+   Licence: Creative Commons Attribution 3.0 (CC BY 3.0)
+   Source: Wikimedia Commons — search the exact filename on Commons to view the file page.
+
+8. dorze-houses.jpg
+   Author: Jens Klinzing
+   Licence: Creative Commons Attribution 3.0 (CC BY 3.0)
+   Source: Wikimedia Commons — search the exact filename on Commons to view the file page.
+
+9. kocho-preparation.jpg
+   Author: Richard Mortel
+   Licence: Creative Commons Attribution 2.0 (CC BY 2.0)
+   Source: Wikimedia Commons — search the exact filename on Commons to view the file page.
+
+10. dorze-home-interior.jpg
+    Author: Richard Mortel
+    Licence: Creative Commons Attribution 2.0 (CC BY 2.0)
+    Source: Wikimedia Commons — search the exact filename on Commons to view the file page.
+
+11. nech-sar-panorama.jpg
+    Author: Bernard Gagnon
+    Licence: Creative Commons Attribution-ShareAlike 3.0 (CC BY-SA 3.0)
+    Source: Wikimedia Commons — search the exact filename on Commons to view the file page.
+
+For images that were already in the original project, retain their original source and
+licence records if available. The original ZIP did not include complete source details
+for every pre-existing photograph.
+
+No intentional edits were made to the photographs for this gallery. The site displays
+them with CSS cropping to fit the gallery layout.
